@@ -1,0 +1,29 @@
+{
+  "repo": "ThinkPad-Helix-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ThinkPad Helix",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ThinkPad Helix (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "thinkpad",
+    "helix"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ThinkPad/Helix/Helix 2nd",
+      "slug": "thinkpad-helix-2nd-efi",
+      "title_en": "ThinkPad Helix 2nd",
+      "folder": "ThinkPad-Helix-2nd",
+      "version": "1.0.8"
+    }
+  ]
+}
