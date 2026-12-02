@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **ThinkPad Helix 2nd** — [EFI Download](https://github.com/ocboot/ThinkPad-Helix-Hackintosh-EFI/releases/download/latest/ThinkPad-Helix-2nd-EFI.7z) · [Details](https://ocboot.com/thinkpad-helix-2nd-efi/)
+- **ThinkPad Helix 2nd** — [EFI Download](https://github.com/ocboot/ThinkPad-Helix-Hackintosh-EFI/releases/download/latest/ThinkPad-Helix-2nd-EFI.7z) · [Details](https://ocboot.com/thinkpad-helix-2nd-hackintosh-efi/)
 
 ## Installation Guide
 
