@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "ThinkPad Helix",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ThinkPad Helix (1 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for ThinkPad Helix Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",

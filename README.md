@@ -1,33 +1,34 @@
-# ThinkPad Helix — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="ThinkPad Helix Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-1-green.svg)](https://ocboot.com)
+<h1 align="center">ThinkPad Helix — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **ThinkPad Helix** (Laptop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>ThinkPad Helix</strong> (Laptop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **ThinkPad Helix 2nd** | - | - | macOS | [Download 7z](https://github.com/ocboot/ThinkPad-Helix-Hackintosh-EFI/releases/download/latest/ThinkPad-Helix-2nd-EFI.7z) · [Details](https://ocboot.com/thinkpad-helix-2nd-efi/) |
+- **ThinkPad Helix 2nd** — [EFI Download](https://github.com/ocboot/ThinkPad-Helix-Hackintosh-EFI/releases/download/latest/ThinkPad-Helix-2nd-EFI.7z) · [Details](https://ocboot.com/thinkpad-helix-2nd-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### ThinkPad Helix 2nd
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-ThinkPad Helix 2nd (Core M-5Y71, Broadwell-Y 2-in-1 tablet) Hackintosh running macOS Monterey 12.7.6. iGPU, audio, USB, battery, keyboard, trackpad, Bluetooth, and Wi-Fi are all working; no Ethernet port on this model.
+## Disclaimer
 
-Notes: Display artifacts/garbled screen may occur during installation—refer to the workaround included in the EFI package. This model supports up to Monterey 12 maximum.
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/ThinkPad-Helix-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
